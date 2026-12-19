@@ -20,7 +20,7 @@ I'm an AI engineer working across **computational neuroscience**, **computer vis
 
 Most of my public work falls into four buckets:
 
-- **Research at the neuro–AI boundary** — PhD-level work on geometric signatures of computational motifs in neural population dynamics, cortical-model reproduction (Thousand Brains / Monty), and real-time brain–computer interfaces.
+- **Research at the neuro–AI boundary** — cortical-model reproduction (Thousand Brains / Monty) and real-time brain–computer interfaces.
 - **Agentic and evolutionary systems** — neuroevolution for autonomous agents, agentic LLM systems, AlphaZero-style game AI, and reinforcement-learning playgrounds (classic control, Atari, cellular automata).
 - **Document and language intelligence** — generative models for cleaning, restoring, and understanding scanned documents (cGANs, OCR pipelines), plus NLU-driven conversational systems.
 - **Production engineering** — Dockerized microservices, async task queues, and cloud deployments around the above.
@@ -33,7 +33,6 @@ Most of my public work falls into four buckets:
 
 - 🧠 **Brain–computer interfaces** — just shipped [flappy-brain-bci](https://github.com/aifriend/flappy-brain-bci) at the ISRC CN3 Hackathon 2026: a real-time motor-imagery EEG controller (CSP + LDA, LSL in, UDP out) that flies a Flappy Bird clone with your mind.
 - 🧬 **Cortical models** — reproducing and extending the Thousand Brains model (Monty) in [milbrain-showcase](https://github.com/aifriend/milbrain-showcase): verified reproduction, interactive results dashboard, and a plan to grow the architecture via indirect encoding.
-- 🔬 **Geometric signatures** — pushing [geometric-signatures-proposal](https://github.com/aifriend/geometric-signatures-proposal) into Phase 3: biological validation on IBL and Allen Brain Observatory data, testing whether the geometric motif signatures discovered in constrained RNNs (persistent homology + RSA/CKA + MARBLE) hold up in real cortex.
 - 🤖 **Embodied & evolutionary agents** — training general-purpose and embodied agents with Gymnasium + MuJoCo in [evosim](https://github.com/aifriend/evosim), and iterating on [f1-neuroevolution](https://github.com/aifriend/f1-neuroevolution) (80 AI cars, 7-level curriculum, Three.js visualization).
 - 🎮 **Game AI** — [lighthouses_aicontest](https://github.com/aifriend/lighthouses_aicontest), a public playground for the FaROS LaSER lighthouse strategy game (Euskal Encounter AI Contest): engine, maps, example bots, live viewer and a headless match runner — write your own bot and compete.
 - 📝 **Latest writeup** — [*Why I trained 80 cars to race using nothing but mutation and selection*](https://medium.com/@j.b.lopez.acc/why-i-trained-80-cars-to-race-using-nothing-but-mutation-and-selection-b08e42ba07b2) — a field report on neuroevolution, gradient-free learning, and what the cars surprised me with.
@@ -49,7 +48,7 @@ Most of my public work falls into four buckets:
 |---|---|---|
 | [**flappy-brain-bci**](https://github.com/aifriend/flappy-brain-bci) | Real-time motor-imagery EEG controller (CSP + LDA, LSL in, UDP out) for the Flappy Brain game — ISRC CN3 Hackathon 2026. | Python · EEG · LSL · BCI |
 | [**milbrain-showcase**](https://github.com/aifriend/milbrain-showcase) | Reproducing & extending the Thousand Brains cortical model (Monty): verified reproduction, interactive dashboard, and growth plan via indirect encoding. | Python · Monty · Neuroscience |
-| [**geometric-signatures-proposal**](https://github.com/aifriend/geometric-signatures-proposal) | PhD codebase — discovering geometric signatures of reusable computational motifs in neural population dynamics. Constrained RNNs + biological validation on IBL & Allen Brain Observatory. | Python · PyTorch · uv · Streamlit |
+| [**geometric-signatures-proposal**](https://github.com/aifriend/geometric-signatures-proposal) | Closed project — asked whether four computational motifs leave distinct geometric signatures in trained networks. The claim was not established, and the repository explains why. | Python · PyTorch · uv · Streamlit |
 | [**computational_neuroscience**](https://github.com/aifriend/computational_neuroscience) | Computational neuroscience experiments and learning notebooks — neural dynamics, encoding, decision theory, statistical inference. | Python · Notebooks |
 
 **🤖 Agentic, evolutionary & simulation systems**
@@ -58,7 +57,7 @@ Most of my public work falls into four buckets:
 |---|---|---|
 | [**f1-neuroevolution**](https://github.com/aifriend/f1-neuroevolution) | 80 AI cars learn F1-style racing through genetic algorithms across a 7-level track curriculum. Browser visualization + headless trainer with plateau-based escalation. | JavaScript · Three.js · Node · Vitest |
 | [**evosim**](https://github.com/aifriend/evosim) | Training general-purpose and embodied agents with Gymnasium and MuJoCo. | Python · Gymnasium · MuJoCo |
-| [**emergence-sims**](https://github.com/aifriend/emergence-sims) | Interactive simulation portfolio — emergence, minds, agents & markets, live in the browser at [**emergence-lab**](https://www.watchitemerge.info). | Next.js · Three.js · TypeScript |
+| [**emergence-sims**](https://watchitemerge.info/) | Interactive simulation portfolio — emergence, minds, agents & markets, live in the browser at [**emergence-lab**](https://www.watchitemerge.info). | Next.js · Three.js · TypeScript |
 | [**lighthouses_aicontest**](https://github.com/aifriend/lighthouses_aicontest) | Playground for the FaROS LaSER lighthouse strategy game — engine, maps, example bots, live pygame viewer, and a headless match runner with stats. | Python · Pygame · Game AI |
 | [**aiasis**](https://github.com/aifriend/aiasis) | In-ear AI assistant — listens via AirPods, reasons about conversations, whispers coaching insights back. | Python · LLMs |
 | [**pong**](https://github.com/aifriend/pong-game-train) · [**atari**](https://github.com/aifriend/atari57-sandbox) · [**gameoflife**](https://github.com/aifriend/gameoflife-sandbox) | Simulation playgrounds — classic control, Atari environments, and Conway-style cellular automata for RL and emergent-behavior experiments. | Python · Pygame · RL |
@@ -114,7 +113,7 @@ Most of my public work falls into four buckets:
 
 ### Beyond code
 
-- **Brain ↔ machine analogies.** I think biological inspiration is undervalued as a source of architectural ideas. My PhD work pushes on this directly — looking for the geometric signatures that distinguish a circuit doing *normalization* from one doing *attractor dynamics*, in both RNNs and real cortex.
+- **Brain ↔ machine analogies.** I think biological inspiration is undervalued as a source of architectural ideas.
 - **Open to collaboration** on neural population analysis, BCIs, neuroevolution, agentic systems, and document intelligence — drop me a line.
 
 ---
